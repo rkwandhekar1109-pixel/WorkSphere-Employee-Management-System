@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (NEVER commit real secrets)
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+client/.env
+client/.env.local
+
+# Build outputs
+dist/
+build/
+client/dist/
+client/build/
+
+# Test & coverage outputs
+coverage/
+server/coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploaded user files & local migration backups/credentials (NEVER commit)
+server/uploads/
+server/backups/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
