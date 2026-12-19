@@ -173,7 +173,7 @@ Install the following software:
 ### 6.2 Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/rkwandhekar1109-pixel/WorkSphere-Employee-Management-System)
 ```
 
 ### 6.3 Navigate to the Project Folder
@@ -561,7 +561,7 @@ Do not mark tests as passed unless they have completed successfully.
 
 **LinkedIn:** https://www.linkedin.com/in/krushna-wandhekar-086a782a0
 
-**GitHub Repository:** https://github.com/rkwandhekar1109-pixel/WorkSphere-Employee-Management-System?utm_source=chatgpt.com
+**GitHub Repository:**  https://github.com/rkwandhekar1109-pixel/WorkSphere-Employee-Management-System
 
 ---
 
